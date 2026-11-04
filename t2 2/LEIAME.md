@@ -1,4 +1,5 @@
 # Trabalho 2 (2026/2) - Programação Funcional
+# Mateus Huster e Lorenzo Kalil
 
 Simulador de computador hipotético em Haskell.
 
